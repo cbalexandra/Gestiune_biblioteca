@@ -68,3 +68,4 @@ Figma – proiectarea interfeței grafice.
 Git – controlul versiunilor.
 
 GitHub – găzduirea repository-ului.
+Prototipul Figma și diagrama UML sunt incluse în folderele prototype și diagrams.
