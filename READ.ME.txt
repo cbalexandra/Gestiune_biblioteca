@@ -20,7 +20,7 @@ Evidența cititorilor.
 
 3. Structura proiectului
 
-Gestiune-Biblioteca-Desktop/
+Gestiune_biblioteca/
 │
 ├── docs/
 │   └── arhitectura.md
