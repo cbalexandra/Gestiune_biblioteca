@@ -1,0 +1,70 @@
+Gestiune Biblioteca
+
+1. Descrierea proiectului
+
+Gestiune Biblioteca este un proiect care prezintă conceptul unei aplicații desktop pentru gestionarea unei biblioteci. Aplicația facilitează organizarea cărților, evidența cititorilor și gestionarea împrumuturilor și retururilor.
+
+2. Funcționalități principale
+
+Vizualizarea catalogului de cărți.
+
+Căutarea și filtrarea cărților.
+
+Adăugarea cărților noi.
+
+Gestionarea împrumuturilor.
+
+Înregistrarea retururilor.
+
+Evidența cititorilor.
+
+3. Structura proiectului
+
+Gestiune-Biblioteca-Desktop/
+│
+├── docs/
+│   └── arhitectura.md
+│
+├── diagrams/
+│   └── uml-use-case.png
+│
+├── prototype/
+│   ├── descriere.md
+│   └── imagini/
+│
+└── README.md
+
+4. Arhitectura modulară
+
+Aplicația este organizată în trei module:
+
+Interfața grafică – permite utilizatorului să interacționeze cu aplicația.
+
+Logica aplicației – gestionează operațiile și verifică informațiile introduse.
+
+Stratul de date – păstrează informațiile despre cărți, cititori și împrumuturi.
+
+5. Diagrama UML
+
+Diagrama Use Case prezintă principalele acțiuni pe care bibliotecarul le poate realiza în aplicație.
+
+
+
+6. Prototipul Figma
+
+Prototipul interfeței grafice a fost realizat în Figma și conține trei ecrane principale:
+
+Pagina principală cu catalogul cărților.
+
+Formularul pentru adăugarea unei cărți.
+
+Formularul pentru gestionarea împrumuturilor și retururilor.
+
+Link prototip: https://www.figma.com/proto/LZV1eHH9iRto4hqKfAoPIb/Untitled?node-id=0-1&t=dwlESrDmW8K1vwT8-1
+7. Instrumente utilizate
+
+Figma – proiectarea interfeței grafice.
+
+Git – controlul versiunilor.
+
+GitHub – găzduirea repository-ului.
